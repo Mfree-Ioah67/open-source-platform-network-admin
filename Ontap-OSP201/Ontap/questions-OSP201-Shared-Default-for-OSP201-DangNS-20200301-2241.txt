@@ -1,0 +1,274 @@
+// question: 0  name: Switch category to $course$/Default for OSP201-DangNS
+$CATEGORY: $course$/Default for OSP201-DangNS
+
+
+// question: 180682  name: A database server should typically be restricted to listening on which port?
+::A database server should typically be restricted to listening on which port?::[html]A database server should typically be restricted to listening on which port?{
+	~eth0
+	~All ports
+	=Loopback
+	~Looparound
+}
+
+
+// question: 180681  name: A set of services that get started is determined by which of the following?
+::A set of services that get started is determined by which of the following?::[html]A set of services that get started is determined by which of the following?{
+	=Runlevel
+	~Init
+	~Process control
+	~Init.d
+}
+
+
+// question: 180690  name: In what file on a remote system would you copy an SSH public key?
+::In what file on a remote system would you copy an SSH public key?::[html]In what file on a remote system would you copy an SSH public key?{
+	=.ssh/authorized_keys
+	~.ssh/id_rsa.pub
+	~.ssh/id_dsa.pub
+	~.ssh/id_authorized.pub
+}
+
+
+// question: 180669  name: Runlevel 5 is commonly used for what purpose?
+::Runlevel 5 is commonly used for what purpose?::[html]Runlevel 5 is commonly used for what purpose?{
+	~Single user
+	~Multiuser, no network
+	=Multiuser, GUI
+	~Multiuser, network, no GUI
+}
+
+
+// question: 180684  name: Systemctl is used to perform what system function?
+::Systemctl is used to perform what system function?::[html]Systemctl is used to perform what system function?{
+	~Install packages
+	=Manage services
+	~Manage passwords
+	~Configure the Web server
+}
+
+
+// question: 180668  name: Under normal circumstances, what happens when a system can’t be booted with a...
+::Under normal circumstances, what happens when a system can’t be booted with a...::[html]Under normal circumstances, what happens when a system can’t be booted with a newly installed Linux kernel?{
+	~You need to install the old kernel.
+	~The system can’t be booted. You need to reinstall that Linux distribution
+	~The system can’t be booted. You need to recover the old Linux kernel with the help of a recovery or rescue mode for that distribution.
+	=The old kernel is still available through the boot loader.
+}
+
+
+// question: 180665  name: What is the primary purpose of hardening an operating system?
+::What is the primary purpose of hardening an operating system?::[html]What is the primary purpose of hardening an operating system?{
+	~Creating a bastion host
+	~Building a Web server
+	=Protecting against attack
+	~Building a kernel
+}
+
+
+// question: 180685  name: What might services implement to provide better protection from remote attacks?
+::What might services implement to provide better protection from remote attacks?::[html]What might services implement to provide better protection from remote attacks?{
+	=Access control lists
+	~Systemctl
+	~Initd
+	~Firewall-lib
+}
+
+
+// question: 180671  name: What would you use to provide access control at the network level without ...
+::What would you use to provide access control at the network level without ...::[html]What would you use to provide access control at the network level without using the super server?{
+	~Network libraries
+	~UDP ACLs
+	=TCP Wrapper
+	~TCP ACLs
+}
+
+
+// question: 180673  name: Which of the following  files is not normally readable by all users?
+::Which of the following  files is not normally readable by all users?::[html]Which of the following  files is not normally readable by all users?{
+	~/etc/passwd
+	=/etc/shadow
+	~/etc/group
+	~/etc/login.defs
+}
+
+
+// question: 180688  name: Which of the following actions is not used with the -j switch for the ...
+::Which of the following actions is not used with the -j switch for the ...::[html]Which of the following actions is not used with the -j switch for the iptables command?{
+	~DROP
+	~REJECT
+	~LOG
+	=FORWARD
+}
+
+
+// question: 180687  name: Which of the following commands can be used to customize the SELinux ...
+::Which of the following commands can be used to customize the SELinux ...::[html]Which of the following commands can be used to customize the SELinux characteristics of a file?{
+	~fixfiles
+	=chcon
+	~restorecon
+	~secon
+}
+
+
+// question: 180674  name: Which of the following commands can be used to revise expiration information ...
+::Which of the following commands can be used to revise expiration information ...::[html]Which of the following commands can be used to revise expiration information on a user password?{
+	~useradd
+	~passwd
+	~groupmod
+	=chage
+}
+
+
+// question: 180680  name: Which of the following commands lists quota usage by user?
+::Which of the following commands lists quota usage by user?::[html]Which of the following commands lists quota usage by user?{
+	~quota
+	=requota
+	~quotacheck
+	~quotarep
+}
+
+
+// question: 180675  name: Which of the following commands only requires the password of a configured ...
+::Which of the following commands only requires the password of a configured ...::[html]Which of the following commands only requires the password of a configured standard user?{
+	~sudoers
+	=sudo
+	~su
+	~sg
+}
+
+
+// question: 180664  name: Which of the following components makes up the core of the Linux operating ...
+::Which of the following components makes up the core of the Linux operating ...::[html]Which of the following components makes up the core of the Linux operating system?{
+	~Cloned software from Unix
+	=The kernel
+	~Linux libraries
+	~Linux services
+}
+
+
+// question: 180663  name: Which of the following concepts is part of the C-I-A triad?
+::Which of the following concepts is part of the C-I-A triad?::[html]Which of the following concepts is part of the C-I-A triad?{
+	~Authority
+	~Access
+	~Authenticity
+	=Availability
+}
+
+
+// question: 180686  name: Which of the following configuration files is considered first with respect ...
+::Which of the following configuration files is considered first with respect ...::[html]Which of the following configuration files is considered first with respect to TCP Wrapper security?{
+	~/etc/inetd.conf
+	~/etc/xinetd.conf
+	=/etc/hosts.allow
+	~/etc/hosts.deny
+}
+
+
+// question: 180679  name: Which of the following directories contain GPG private and public keys?
+::Which of the following directories contain GPG private and public keys?::[html]Which of the following directories contain GPG private and public keys?{
+	~.gpg
+	~.gpgkeys
+	=.gnupg
+	~.keys
+}
+
+
+// question: 180677  name: Which of the following directories typically includes files associated with ...
+::Which of the following directories typically includes files associated with ...::[html]Which of the following directories typically includes files associated with third-party applications?{
+	~/etc/
+	~/home/
+	=/opt/
+	~/usr/
+}
+
+
+// question: 180678  name: Which of the following filesystem formats is best suited for a smaller volume?
+::Which of the following filesystem formats is best suited for a smaller volume?::[html]Which of the following filesystem formats is best suited for a smaller volume?{
+	=ext2
+	~ext3
+	~ext4
+	~reiserfs
+}
+
+
+// question: 180667  name: Which of the following is not a potential security issue with respect to the ...
+::Which of the following is not a potential security issue with respect to the ...::[html]Which of the following is not a potential security issue with respect to the Linux GUI?{
+	=The Linux GUI is a client-server system.
+	~Linux GUI applications can be networked.
+	~Linux GUI applications can be accessed over an SSH connection.
+	~Users can log into the Linux GUI remotely.
+}
+
+
+// question: 180670  name: Which of the following is the super server that launches applications based ...
+::Which of the following is the super server that launches applications based ...::[html]Which of the following is the super server that launches applications based on connection attempts?{
+	~init
+	~superserv
+	=xinetd
+	~init.d
+}
+
+
+// question: 180676  name: Which of the following polkit concepts is associated with configuring access ...
+::Which of the following polkit concepts is associated with configuring access ...::[html]Which of the following polkit concepts is associated with configuring access rules to special desktop tools by user?{
+	~Implicit authorizations
+	=Explicit authorizations
+	~Administrative authorizations
+	~Polkit authorizations
+}
+
+
+// question: 180689  name: Which of the following services are required with Kerberos?
+::Which of the following services are required with Kerberos?::[html]Which of the following services are required with Kerberos?{
+	~Telnet
+	~NFS
+	=NTP
+	~Samba
+}
+
+
+// question: 180691  name: Which of the following services is not part of the LAMP stack?
+::Which of the following services is not part of the LAMP stack?::[html]Which of the following services is not part of the LAMP stack?{
+	~Linux
+	~Apache
+	~MySQL
+	=Postfix
+}
+
+
+// question: 180692  name: Which of the following should not be included on a public DNS server?
+::Which of the following should not be included on a public DNS server?::[html]Which of the following should not be included on a public DNS server?{
+	~Mail server IP addresses
+	~DNS server IP addresses
+	~Web server IP addresses
+	=Squid server IP addresses
+}
+
+
+// question: 180666  name: Which of the following statements is not true about a live CD distribution? ...
+::Which of the following statements is not true about a live CD distribution? ...::[html]Which of the following statements is not true about a live CD distribution? Assume your system can boot from appropriate locations.{
+	=It can be booted from a DVD drive.
+	~It can be booted from a USB port.
+	~It automatically installs that Linux distribution on your system.
+	~It provides administrative control of your system without a password.
+}
+
+
+// question: 180672  name: Which package manager does Red Hat Enterprise Linux use?
+::Which package manager does Red Hat Enterprise Linux use?::[html]Which package manager does Red Hat Enterprise Linux use?{
+	~apt
+	~rpm
+	=SlackPack
+	~tgz
+}
+
+
+// question: 180683  name: Which utility would you use to add or remove packages on a Debian or Ubuntu ...
+::Which utility would you use to add or remove packages on a Debian or Ubuntu ...::[html]Which utility would you use to add or remove packages on a Debian or Ubuntu system?{
+	~Yum
+	~Apt-cache
+	=Apt-get
+	~Bin
+}
+
+

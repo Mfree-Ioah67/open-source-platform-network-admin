@@ -1,0 +1,103 @@
+// question: 0  name: Switch category to $course$/OSP201-PHUTT7
+$CATEGORY: $course$/OSP201-PHUTT7
+
+
+// question: 239215  name: Chap1-Q001
+::Chap1-Q001::[html]<p><span style\="font-size\:11.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following components makes up the\ncore of the Linux operating system?</span><br></p>{
+	~<p><span style\="font-size\:11.0pt;font-family\:&quot;Times New Roman&quot;,serif">Cloned software from Unix</span><br></p>
+	=<p><span style\="font-size\:11.0pt;font-family\:&quot;Times New Roman&quot;,serif">The kernel</span><br></p>
+	~<p><span style\="font-size\:11.0pt;font-family\:&quot;Times New Roman&quot;,serif">Linux libraries</span><br></p>
+	~<p><span style\="font-size\:11.0pt;font-family\:&quot;Times New Roman&quot;,serif">Linux services</span><br></p>
+}
+
+
+// question: 239216  name: Chap1-Q002
+::Chap1-Q002::[html]<span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Linux is based on which of the following?</span>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Debian</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Ubuntu</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Xinu</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Unix</span><br></p>
+}
+
+
+// question: 239217  name: Chap1-Q003
+::Chap1-Q003::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">What is the primary purpose of hardening an\noperating system?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Creating a bastion host</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Building a Web server</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Protecting against attack</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Building a kernel</span><br></p>
+}
+
+
+// question: 239241  name: Chap1-Q004
+::Chap1-Q004::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following statements best describes\nthe structure of the Linux kernel?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">A single monolithic kernel</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">A completely modular kernel</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">A modular core with monolithic components</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">A monolithic core with modular components</span><br></p>
+}
+
+
+// question: 239242  name: Chap2-Q005
+::Chap2-Q005::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following is a security risk\nassociated with the LILO boot loader?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Changes to LILO can be password protected.</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">It supports password-free access to the\nadministrative account.</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">It allows a user to boot Microsoft Windows.</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">It supports the booting of a monolithic Linux\nkernel.</span><br></p>
+}
+
+
+// question: 239299  name: Chap2-Q006
+::Chap2-Q006::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following statements best describes\nthe role of mandatory access controls?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">They protect other services after a security\nbreach in an account.</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">They protect a system from access by a malicious\nuser through firewalls.</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">They disable cleartext services such as Telnet.</span><br></p>
+	~<span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">They provide specific requirements for access to\ncritical services</span><br>
+}
+
+
+// question: 239323  name: Chap4-Q008
+::Chap4-Q008::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following commands can be used to\nrevise expiration information on a user password?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">useradd</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">passwd</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">groupmod</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">chage</span><br></p>
+}
+
+
+// question: 239304  name: Chap4-Q7
+::Chap4-Q7::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following files is <i>not </i>normally\nreadable by all users?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/passwd</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/shadow</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/group</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/login.defs</span><br></p>
+}
+
+
+// question: 239330  name: Chap5-Q009
+::Chap5-Q009::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">Which of the following directories typically\nincludes files associated with third-party applications?</span><br></p>{
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/home/</span><br></p>
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/opt/</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/usr/</span><br></p>
+}
+
+
+// question: 239331  name: Chap5-Q010
+::Chap5-Q010::[html]<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">If you try to change files remotely on a shared\nNFS directory as the root administrative user, what happens?</span><br></p>{
+	=<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">The change fails because the root user on one\nsystem is the nobody user on another system.</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">The change is successful.</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">The change is successful even if the NFS\ndirectory is shared in read-only mode.</span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">The change fails unless you log in with the root\nadministrative password from the remote system.</span><br></p>
+}
+
+
+// question: 239340  name: Chap5-Q011
+::Chap5-Q011::[html]<span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">What configuration file is used to configure\nACLs for a filesystem?</span>{
+	=<span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif"><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/fstab</span></span>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif"><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/acl</span></span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif"><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/pam.d/acl</span></span><br></p>
+	~<p><span style\="font-size\:12.0pt;font-family\:&quot;Times New Roman&quot;,serif">/etc/filesystems</span><br></p>
+}
+
+

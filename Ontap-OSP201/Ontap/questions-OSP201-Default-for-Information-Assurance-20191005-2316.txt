@@ -1,0 +1,2218 @@
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+
+
+// question: 103957  name: U01-Q001
+::U01-Q001::Which of the following components makes up the core of the Linux operating system?{
+	~Cloned software from Unix
+	=The kernel
+	~Linux libraries
+	~Linux services
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+
+
+// question: 103987  name: U01-Q001
+::U01-Q001::[html]Which of the following directories typically includes files associated with third-party applications?{
+	~[moodle]/etc/
+	~[moodle]/home/
+	=[moodle]/opt/
+	~[moodle]/usr/
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+
+
+// question: 103958  name: U01-Q002
+::U01-Q002::Which of the following is an open source license?{
+	~Freeware
+	~Public domain
+	=GNU GPL
+	~Any Microsoft license
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+
+
+// question: 103988  name: U01-Q002
+::U01-Q002::Which of the following is an open source license?{
+	~Freeware
+	~Public domain
+	=GNU GPL
+	~Any Microsoft license
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+
+
+// question: 103959  name: U01-Q003
+::U01-Q003::Which of the following might be used to perform intrusion-detection services?{
+	~Apache
+	~X
+	=Snort
+	~Mandrake
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+
+
+// question: 103989  name: U01-Q003
+::U01-Q003::What kind of attack is it when you attempt every possible character combination to crack a password?{
+	=Brute force
+	~Dictionary
+	~Wordlist
+	~Iterative
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+
+
+// question: 103960  name: U01-Q004
+::U01-Q004::Linux is based on which of the following?{
+	~Debian
+	~Ubuntu
+	~Xinu
+	=Unix
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 01
+
+
+// question: 103990  name: U01-Q004
+::U01-Q004::Which of the following services or protocols can be used to add security to Telnet?{
+	=SSL
+	~NTP
+	~SSH
+	~PAP
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 01
+
+
+// question: 103961  name: U01-Q005
+::U01-Q005::What is the primary purpose of hardening an operating system?{
+	~Creating a bastion host
+	~Building a Web server
+	=Protecting against attack
+	~Building a kernel
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+
+
+// question: 103962  name: U02-Q001
+::U02-Q001::Which of the following statements best describes the structure of the Linux kernel?{
+	~A single monolithic kernel
+	~A completely modular kernel
+	=A modular core with monolithic components
+	~A monolithic core with modular components
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+
+
+// question: 103991  name: U02-Q001
+::U02-Q001::[html]A set of services that get started is determined by which of the following?{
+	=[moodle]Runlevel
+	~[moodle]Init
+	~[moodle]Process control
+	~[moodle]Init.d
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+
+
+// question: 103963  name: U02-Q002
+::U02-Q002::Which of the following is a security risk associated with the LILO boot loader?{
+	~Changes to LILO can be password protected.
+	~It supports password-free access to the administrative account.
+	=It allows a user to boot Microsoft Windows.
+	~It supports the booting of a monolithic Linux kernel.
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+
+
+// question: 103992  name: U02-Q002
+::U02-Q002::Which utility would you use to add or remove packages on a Debian or Ubuntu system?{
+	~Yum
+	~Apt-cache
+	=Apt-get
+	~Bin
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+
+
+// question: 103964  name: U02-Q003
+::U02-Q003::Which of the following services should not be disabled on a bastion host used as an FTP server? Assume that the host is administered remotely, over an encrypted connection.{
+	~SSH
+	~Telnet
+	~CUPS
+	=iptables
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+
+
+// question: 103993  name: U02-Q003
+::U02-Q003::Which of the following is the first process that runs after the kernel loads on most Linux systems?{
+	=init
+	~inetd
+	~xinetd
+	~superserv
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+
+
+// question: 103965  name: U02-Q004
+::U02-Q004::Which of the following authentication tools work locally?{
+	~NIS
+	~PAM
+	=LDAP
+	~Winbind
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+
+
+// question: 103994  name: U02-Q004
+::U02-Q004::Runlevel 5 is commonly used for what purpose?{
+	~Single user
+	~Multiuser, no network
+	=Multiuser, GUI
+	~Multiuser, network, no GUI
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+
+
+// question: 103966  name: U02-Q005
+::U02-Q005::Which of the following is an example of discretionary access controls?{
+	~SELinux
+	=AppArmor
+	~PolicyKit
+	~User-defined read, write, and execute permissions
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+
+
+// question: 103995  name: U02-Q005
+::U02-Q005::Which of the following commands can be used to unpack and uncompress a stock kernel in .xz format?{
+	~tar xzf
+	=tar xjf
+	~tar xbf
+	~tar xuf
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 02
+
+
+// question: 103967  name: U02-Q006
+::U02-Q006::Which of the following statements best describes the role of mandatory access controls?{
+	~They protect other services after a security breach in an account.
+	~They protect a system from access by a malicious user through firewalls.
+	=They disable cleartext services such as Telnet.
+	~They provide specific requirements for access to critical services.
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 02
+
+
+// question: 103996  name: U02-Q006
+::U02-Q006::Name the section of the kernel confguration tool related to formats such as ext2 and ext3.{
+	=Filesystems
+	~Device Drivers
+	~Networking
+	~Security Features
+}
+
+
+// question: 103997  name: U02-Q007
+::U02-Q007::Which of the following actions should you not take when implementing a new kernel?{
+	=Upgrade
+	~Install
+	~Patch
+	~Compile
+}
+
+
+// question: 103998  name: U02-Q008
+::U02-Q008::Which command is commonly used to install and update packages from the command line on Red Hat systems?{
+	=yum
+	~apt
+	~get
+	~update
+}
+
+
+// question: 103999  name: U02-Q009
+::U02-Q009::[html]Which of the following files contain the addresses of remote repositories?{
+	=[moodle]/etc/apt/sources.list
+	~[moodle]/etc/apt/apt.conf
+	~[moodle]/etc/apt.conf
+	~[moodle]/etc/apt/apt.conf.d/10periodic
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 03
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 03
+
+
+// question: 104000  name: U03-Q001
+::U03-Q001::What is the primary purpose of hardening an operating system?{
+	~Creating a bastion host
+	~Building a Web server
+	=Protecting against attack
+	~Building a kernel
+}
+
+
+// question: 104001  name: U03-Q002
+::U03-Q002::Which of the following commands prohibits access from all users except the user owner and members of the group that owns the fle named flename?{
+	=chmod 770 filename
+	~chmod 707 filename
+	~chmod 077 filename
+	~chmod 007 filename
+}
+
+
+// question: 104002  name: U03-Q003
+::U03-Q003::What confguration fle is used to confgure ACLs for a flesystem?{
+	=/etc/fstab
+	~/etc/acl
+	~/etc/pam.d/acl
+	~/etc/flesystems
+}
+
+
+// question: 104003  name: U03-Q004
+::U03-Q004::[html]Which of the following files is not normally readable by all users?{
+	~[moodle]/etc/passwd
+	=[moodle]/etc/shadow
+	~[moodle]/etc/group
+	~[moodle]/etc/login.defs
+}
+
+
+// question: 104004  name: U03-Q005
+::U03-Q005::[html]Which of the following files contains information about time limits on a password?{
+	~[moodle]/etc/passwd
+	=[moodle]/etc/shadow
+	~[moodle]/etc/group
+	~[moodle]/etc/gshadow
+}
+
+
+// question: 104005  name: U03-Q006
+::U03-Q006::Which of the following commands can be used to revise expiration information on a user password?{
+	~useradd
+	~passwd
+	~groupmod
+	=chage
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 04
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 04
+
+
+// question: 103968  name: U04-Q001
+::U04-Q001::Which of the following files is not normally readable by all users?{
+	~/etc/passwd
+	=/etc/shadow
+	~/etc/group
+	~/etc/login.defs
+}
+
+
+// question: 103969  name: U04-Q002
+::U04-Q002::Which of the following files contains information about time limits on a password?{
+	~/etc/passwd
+	=/etc/shadow
+	~/etc/group
+	~/etc/gshadow
+}
+
+
+// question: 103970  name: U04-Q003
+::U04-Q003::[html]Which of the following commands can be used to revise expiration information on a user password?{
+	~[moodle]useradd
+	~[moodle]passwd
+	~[moodle]groupmod
+	=[moodle]chage
+}
+
+
+// question: 103971  name: U04-Q004
+::U04-Q004::Which of the following commands only requires the password of a configured standard user?{
+	~sudoers
+	=sudo
+	~su
+	~sg
+}
+
+
+// question: 103972  name: U04-Q005
+::U04-Q005::[html]Which of the following commands can help identify network ports used by NIS through the portmapper?{
+	~[moodle]nismap -p
+	~[moodle]ypbind -p
+	=[moodle]rpcinfo -p
+	~[moodle]portmap -p
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+
+
+// question: 103973  name: U05-Q001
+::U05-Q001::Which of the following directories typically includes files associated with third-party applications?{
+	~/etc/
+	~/home/
+	=/opt/
+	~/usr/
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+
+
+// question: 104006  name: U05-Q001
+::U05-Q001::Packages associated with SSH include a client for which of the following protocols?{
+	~Samba
+	~FTP
+	=Telnet
+	~SMTP
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+
+
+// question: 103974  name: U05-Q002
+::U05-Q002::Which of the following directories is most well suited as a read-only mount point?{
+	=/boot/
+	~/home/
+	~/mnt/
+	~/srv/
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+
+
+// question: 104007  name: U05-Q002
+::U05-Q002::Which of the following services are required with Kerberos?{
+	~Telnet
+	~NFS
+	=NTP
+	~Samba
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+
+
+// question: 103975  name: U05-Q003
+::U05-Q003::Which of the following filesystem formats is best suited for a smaller volume?{
+	=ext2
+	~ext3
+	~ext4
+	~reiserfs
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+
+
+// question: 104008  name: U05-Q003
+::U05-Q003::What is the command that can create users and passwords for access to a Web directory in Apache{
+	~htaccess
+	=htpasswd
+	~apachepass
+	~apacheaccess
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+
+
+// question: 103976  name: U05-Q004
+::U05-Q004::Which of the following commands prohibits access from all users except the user owner and members of the group that owns the file named filename?{
+	=chmod 770 filename
+	~chmod 707 filename
+	~chmod 077 filename
+	~chmod 007 filename
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+
+
+// question: 104009  name: U05-Q004
+::U05-Q004::[html]Which of the following confguration files is most important for Postfx?{
+	=[moodle]main.cf
+	~[moodle]master.cf
+	~[moodle]maps.cf
+	~[moodle]submit.cf
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+
+
+// question: 103977  name: U05-Q005
+::U05-Q005::If you try to change files remotely on a shared NFS directory as the root administrative user, what happens?{
+	=The change fails because the root user on one system is the nobody user on another system.
+	~The change is successful.
+	~The change is successful even if the NFS directory is shared in read-only mode.
+	~The change fails unless you log in with the root administrative password from the remote system.
+}
+
+
+// question: 103978  name: U05-Q006
+::U05-Q006::Which of the following directories is appropriate for quotas?{
+	~/etc/
+	=/home/
+	~/opt/
+	~/usr/
+}
+
+
+// question: 103979  name: U05-Q007
+::U05-Q007::Which of the following commands lists quota usage by user?{
+	~quota
+	=repquota
+	~quotacheck
+	~quotarep
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 05
+
+
+// question: 104010  name: U05-Q007
+::U05-Q007::Which of the following services should not be disabled on a bastion host used as an FTP server? Assume that the host is administered remotely, over an encrypted connection.{
+	~SSH
+	~Telnet
+	~CUPS
+	=iptables
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 05
+
+
+// question: 103980  name: U05-Q008
+::U05-Q008::What configuration file is used to configure ACLs for a filesystem?{
+	=/etc/fstab
+	~/etc/acl
+	~/etc/pam.d/acl
+	~/etc/filesystems
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 06
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 06
+
+
+// question: 103981  name: U06-Q001
+::U06-Q001::Which of the following configuration files is considered first with respect to TCP Wrapper security?{
+	~/etc/inetd.conf
+	~/etc/xinetd.conf
+	=/etc/hosts.allow
+	~/etc/hosts.deny
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 06
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 06
+
+
+// question: 104011  name: U06-Q001
+::U06-Q001::What might services implement to provide better protection from remote attacks?{
+	=Access control lists
+	~Systemctl
+	~Initd
+	~Firewall-lib
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 06
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 06
+
+
+// question: 103982  name: U06-Q002
+::U06-Q002::Which of the following commands can be used to customize the SELinux characteristics of a file?{
+	~fixfiles
+	=chcon
+	~restorecon
+	~secon
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 06
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 06
+
+
+// question: 104012  name: U06-Q002
+::U06-Q002::[html]Which of the following confguration files is considered first with respect to TCP Wrapper security?&nbsp;{
+	~[moodle]/etc/inetd.conf
+	~[moodle]/etc/xinetd.conf
+	=[moodle]/etc/hosts.allow
+	~[moodle]/etc/hosts.deny
+}
+
+
+// question: 104013  name: U06-Q003
+::U06-Q003::Which of the following actions is not used with the -j switch for the iptables command?{
+	~DROP
+	~REJECT
+	~LOG
+	=FORWARD
+}
+
+
+// question: 104014  name: U06-Q004
+::U06-Q004::Which of the following iptables command switches adds a rule to the middle of a chain?{
+	~-A
+	=-I
+	~-L
+	~-C
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 07
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 07
+
+
+// question: 103983  name: U07-Q001
+::U07-Q001::Which of the following features is no longer associated with a separate kernel on many Linux distributions?{
+	~Virtual machine hosts
+	~Xen
+	=SMP
+	~Servers
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 07
+$CATEGORY: $cat1$/Default for Information Assurance/HaiH-Fall2018/Chapter 07
+
+
+// question: 104015  name: U07-Q001
+::U07-Q001::Which of the following components makes up the core of the Linux operating system?{
+	~Cloned software from Unix
+	=The kernel
+	~Linux libraries
+	~Linux services
+}
+
+
+// question: 104016  name: U07-Q002
+::U07-Q002::Which of the following statements best describes the structure of the Linux kernel?{
+	~A single monolithic kernel
+	~A completely modular kernel
+	=A modular core with monolithic components
+	~A monolithic core with modular components
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 09
+$CATEGORY: $cat1$/Default for Information Assurance/PhuTT7-Fall2018/Chapter 09
+
+
+// question: 103984  name: U09-Q001
+::U09-Q001::Which of the following options supports remote updates from a Web-based interface?{
+	~Minimal installation
+	~No automatic updates
+	~Install security updates automatically
+	=Manage system with Landscape
+}
+
+
+// question: 103985  name: U09-Q002
+::U09-Q002::Which of the following directories is a standard location for packages downloaded from an Ubuntu repository?{
+	=/var/cache/apt/
+	~/var/cache/yum/
+	~/tmp/
+	~/root/
+}
+
+
+// question: 103986  name: U09-Q003
+::U09-Q003::Which of the following is not a reason to test updates before installing them on a gold baseline?{
+	~Potential effects on compiled software
+	~Support issues with third-party software
+	=Source code is unverified
+	~Potential interactions with other software
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74773  name: Unit 01 - Q001
+::Unit 01 - Q001::[html]Which of the following concepts is part of the C-I-A triad?{
+	~Authority
+	~Access
+	~Authenticity
+	=Availability
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114710  name: Unit 01 - Q001
+::Unit 01 - Q001::[html]Linux is based on which of the following?{
+	~Debian
+	~Ubuntu
+	~Xinu
+	=Unix
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74823  name: Unit 01 - Q001
+::Unit 01 - Q001::[html]Which of the following components makes up the core of the Linux operating system?{
+	~Cloned software from Unix
+	=The kernel
+	~Linux libraries
+	~Linux services
+}
+
+
+// question: 74774  name: Unit 01 - Q002
+::Unit 01 - Q002::[html]Which of the following is an open source license?{
+	~Freeware
+	~Public domain
+	=GNU GPL
+	~Any Microsoft license
+}
+
+
+// question: 74824  name: Unit 01 - Q002
+::Unit 01 - Q002::[html]Which of the following might be used to perform intrusion-detection services?{
+	~Apache
+	~X
+	=Snort
+	~Mandrake
+}
+
+
+// question: 74775  name: Unit 01 - Q003
+::Unit 01 - Q003::[html]What percentage of internet Web servers use Linux as their operating system?{
+	~15 percent
+	~25 percent
+	~50 percent
+	=67 percent
+}
+
+
+// question: 74825  name: Unit 01 - Q003
+::Unit 01 - Q003::[html]What is the primary purpose of hardening an operating system?{
+	~Creating a bastion host
+	~Building a Web server
+	=Protecting against attack
+	~Building a kernel
+}
+
+
+// question: 74776  name: Unit 01 - Q004
+::Unit 01 - Q004::[html]What is one risk associated with hand-building a kernel?{
+	=Leaving your system unusable
+	~Creating a custom kernel
+	~Violating the GPL
+	~Not having the right tools
+}
+
+
+// question: 74826  name: Unit 01 - Q004
+::Unit 01 - Q004::[html]What does the acronym C-I-A stand for?{
+	~Correctness, Intrusion, and Analysis
+	~Confidentiality, Intrusion, and Availability
+	=Confidentiality, Integrity, and Availability
+	~Clarity, Integrity, and Availability
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114711  name: Unit 02 - Q002
+::Unit 02 - Q002::[html]Which of the following statements best describes the structure of the Linux kernel?{
+	~A single monolithic kernel
+	~A completely modular kernel
+	=A modular core with monolithic components
+	~A monolithic core with modular components
+}
+
+
+// question: 114712  name: Unit 02 - Q003
+::Unit 02 - Q003::{
+	~You need to install the old kernel.
+	=The old kernel is still available through  the boot loader.
+}
+
+
+// question: 114713  name: Unit 02 - Q004
+::Unit 02 - Q004::[html]Which of the following options is not used to block access from certain IP addresses?{
+	=iptables
+	~SELinux
+	~TCP Wrappers
+	~Extended internet super server
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74777  name: Unit 02 - Q005
+::Unit 02 - Q005::[html]Which of the following services should not be disabled on a bastion host used as an FTP server? Assume that the host is administered remotely, over an encrypted connection.{
+	~SSH
+	~Telnet
+	~CUPS
+	=iptables
+}
+
+
+// question: 74827  name: Unit 02 - Q005
+::Unit 02 - Q005::[html]Which of the following is not a potential security issue with respect to the Linux GUI?{
+	=The Linux GUI is a client-server system.
+	~Linux GUI applications can be networked.
+	~Linux GUI applications can be accessed over an SSH connection.
+	~Users can log into the Linux GUI remotely.
+}
+
+
+// question: 74778  name: Unit 02 - Q006
+::Unit 02 - Q006::[html]Which of the following authentication tools work locally?{
+	~NIS
+	~PAM
+	=LDAP
+	~Winbind
+}
+
+
+// question: 74828  name: Unit 02 - Q006
+::Unit 02 - Q006::[html]Which of the following is a security risk associated with the LILO boot loader?{
+	~Changes to LILO can be password protected.
+	~It supports password-free access to the administrative account.
+	=It allows a user to boot Microsoft Windows.
+	~It supports the booting of a monolithic Linux kernel.
+}
+
+
+// question: 74779  name: Unit 02 - Q007
+::Unit 02 - Q007::[html]Packages associated with SSH include a client for which of the following protocols?{
+	~Samba
+	~FTP
+	=Telnet
+	~SMTP
+}
+
+
+// question: 74829  name: Unit 02 - Q007
+::Unit 02 - Q007::[html]Which of the following is an example of discretionary access controls?{
+	~SELinux
+	=AppArmor
+	~PolicyKit
+	~User-defined read, write, and execute permissions
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114714  name: Unit 03 - Q005
+::Unit 03 - Q005::[html]Which package manager does Red Hat Enterprise Linux use?{
+	~apt
+	~SlackPack
+	=rpm
+	~tgz
+}
+
+
+// question: 114715  name: Unit 03 - Q006
+::Unit 03 - Q006::[html]What kind of attack is it when you attempt  every possible character combination to crack  a password?{
+	=Brute force
+	~Dictionary
+	~Wordlist
+	~Iterative
+}
+
+
+// question: 114716  name: Unit 03 - Q007
+::Unit 03 - Q007::[html]Which of the following is the piece of software used to manage virtual machines?{
+	~Super server
+	=Hypervisor
+	~Central processor
+	~Inetserv
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74780  name: Unit 03 - Q008
+::Unit 03 - Q008::[html]Which package manager does Red Hat Enterprise Linux use?{
+	~apt
+	~SlackPack
+	=rpm
+	~tgz
+}
+
+
+// question: 74830  name: Unit 03 - Q008
+::Unit 03 - Q008::[html]In which directory can network services commonly be found?{
+	~/etc/netserv/
+	=/etc/init.d/
+	~/etc/rc5/
+	~/srv/init.d/
+}
+
+
+// question: 74781  name: Unit 03 - Q009
+::Unit 03 - Q009::[html]Ubuntu and Linux Mint derive from which of the following Linux distributions?{
+	~Red Hat
+	~Xubuntu
+	~Gentoo
+	=Debian
+}
+
+
+// question: 74831  name: Unit 03 - Q009
+::Unit 03 - Q009::[html]Which of the following is the super server that launches applications based on connection attempts?{
+	~init
+	~superserv
+	=xinetd
+	~init.d
+}
+
+
+// question: 74782  name: Unit 03 - Q010
+::Unit 03 - Q010::[html]Runlevel 5 is commonly used for what purpose?{
+	~Single user
+	~Multiuser, no network
+	=Multiuser, GUI
+	~Multiuser, network, no GUI
+}
+
+
+// question: 74832  name: Unit 03 - Q010
+::Unit 03 - Q010::[html]What kind of attack is it when you attempt every possible character combination to crack a password?{
+	=Brute force
+	~Dictionary
+	~Wordlist
+	~Iterative
+}
+
+
+// question: 74783  name: Unit 03 - Q011
+::Unit 03 - Q011::[html]Runlevel 5 is commonly used for what purpose?{
+	~Single user
+	~Multiuser, no network
+	=Multiuser, GUI
+	~Multiuser, network, no GUI
+}
+
+
+// question: 74833  name: Unit 03 - Q011
+::Unit 03 - Q011::[html]What would you use to provide access control at the network level without using the super server?{
+	~Network libraries
+	~UDP ACLs
+	=TCP Wrapper
+	~TCP ACLs
+}
+
+
+// question: 74784  name: Unit 03 - Q012
+::Unit 03 - Q012::[html]Which setting would you use to give certain systems access to a network service through the super server?{
+	=allow_from
+	~open
+	~acl_allow
+	~open_from
+}
+
+
+// question: 74834  name: Unit 03 - Q012
+::Unit 03 - Q012::[html]Which of the following describes a service that starts up and stays running in the background?{
+	~Super server
+	~init
+	~systemd
+	=Daemon
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114717  name: Unit 04 - Q008
+::Unit 04 - Q008::[html]Which of the following polkit concepts is associated with configuring access rules to  special desktop tools by user?{
+	~Implicit authorizations
+	=Explicit authorizations
+	~Administrative authorizations
+	~Polkit authorizations
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74785  name: Unit 04 - Q013
+::Unit 04 - Q013::[html]Which of the following files is not normally readable by all users?{
+	~/etc/passwd
+	=/etc/shadow
+	~/etc/group
+	~/etc/login.defs
+}
+
+
+// question: 74835  name: Unit 04 - Q013
+::Unit 04 - Q013::[html]Which of the following describes a service that starts up and stays running in the background?{
+	~/etc/passwd
+	=/etc/shadow
+	~/etc/group
+	~/etc/gshadow
+}
+
+
+// question: 74786  name: Unit 04 - Q014
+::Unit 04 - Q014::[html]Which of the following commands can be used to revise expiration information on a user password?{
+	~useradd
+	~passwd
+	~groupmod
+	=change
+}
+
+
+// question: 74836  name: Unit 04 - Q014
+::Unit 04 - Q014::[html]Which of the following options in a log configuration file collects information on login attempts and failures?{
+	=auth
+	~sys
+	~log
+	~user
+}
+
+
+// question: 74787  name: Unit 04 - Q015
+::Unit 04 - Q015::[html]Which of the following commands only requires the password of a configured standard user?{
+	~sudoers
+	=sudo
+	~su
+	~sg
+}
+
+
+// question: 74837  name: Unit 04 - Q015
+::Unit 04 - Q015::[html]Which of the following commands can help identify network ports used by NIS through the portmapper?{
+	~nismap -p
+	~ypbind -p
+	=rpcinfo -p
+	~portmap -p
+}
+
+
+// question: 74788  name: Unit 04 - Q016
+::Unit 04 - Q016::[html]Which of the following PAM modules is least related to login information?{
+	~auth
+	~account
+	~password
+	=session
+}
+
+
+// question: 74838  name: Unit 04 - Q016
+::Unit 04 - Q016::[html]Which of the following special permissions is associated with a shared directory? That directory is not accessible to others who are not members of the group owner of that directory.{
+	~SUID
+	=SGID
+	~Sticky bit
+	~Executable bit
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114718  name: Unit 05 - Q009
+::Unit 05 - Q009::[html]Which of the following filesystem formats  is best suited for a smaller volume?{
+	=ext2
+	~ext3
+	~ext4
+	~reiserfs
+}
+
+
+// question: 114719  name: Unit 05 - Q010
+::Unit 05 - Q010::[html]Which of the following Samba directives specify permissions of files created on a shared network directory?{
+	~create_octal
+	=create_mask
+	~create_options
+	~create_write
+}
+
+
+// question: 114720  name: Unit 05 - Q011
+::Unit 05 - Q011::[html]Which of the following commands sets the SUID bit on the file named filename?{
+	~chmod 1770 filename
+	~chmod 2750 filename
+	=chmod 4555 filename
+	~chmod 3777 filename
+}
+
+
+// question: 114721  name: Unit 05 - Q012
+::Unit 05 - Q012::[html]If you try to change files remotely on a shared NFS directory as the root administrative user, what happens?{
+	=The change fails because the root user  on one system is the nobody user on another system.
+	~The change is successful.
+	~The change is successful even if the NFS directory is shared in read-only mode.
+	~The change fails unless you log in with  the root administrative password from the remote system.
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74789  name: Unit 05 - Q017
+::Unit 05 - Q017::[html]Which of the following directories is most well suited as a read-only mount point?{
+	=/boot/
+	~/home/
+	~/mnt/
+	~/srv/
+}
+
+
+// question: 74839  name: Unit 05 - Q017
+::Unit 05 - Q017::[html]Which of the following directories typically includes files associated with third-party applications?{
+	~/etc/
+	~/home/
+	=/opt/
+	~/usr/
+}
+
+
+// question: 74790  name: Unit 05 - Q018
+::Unit 05 - Q018::[html]Which of the following commands is associated with the Linux uni ed key setup disk encryption specification?{
+	~dcrypt
+	~ecryptfs
+	~gpg
+	=cryptsetup
+}
+
+
+// question: 74840  name: Unit 05 - Q018
+::Unit 05 - Q018::[html]What configuration file is used to configure ACLs for a filesystem?{
+	=/etc/fstab
+	~/etc/acl
+	~/etc/pam.d/acl
+	~/etc/filesystems
+}
+
+
+// question: 74791  name: Unit 05 - Q019
+::Unit 05 - Q019::[html]Which of the following commands lists quota usage by user?{
+	~quota
+	=repquota
+	~quotacheck
+	~quotarep
+}
+
+
+// question: 74841  name: Unit 05 - Q019
+::Unit 05 - Q019::[html]Which of the following commands prohibits access from all users except the user owner and members of the group that owns the file named filename?{
+	=chmod 770 filename
+	~chmod 707 filename
+	~chmod 077 filename
+	~chmod 007 filename
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114722  name: Unit 06 - Q013
+::Unit 06 - Q013::[html]SELinux was initially developed as a set of  extensions by which of the following?{
+	=The NSA
+	~The CIA
+	~The Electronic Freedom Foundation
+	~The GNU Foundation
+}
+
+
+// question: 114723  name: Unit 06 - Q014
+::Unit 06 - Q014::[html]In linux, Systemctl is used to perform what system function?{
+	~Install packages
+	=Manage services
+	~Manage passwords
+	~Configure the Web server
+}
+
+
+// question: 114724  name: Unit 06 - Q015
+::Unit 06 - Q015::[html]A database server should typically be restricted  to listening on which port?{
+	~eth0
+	~All ports
+	=Loopback
+	~Looparound
+}
+
+
+// question: 114725  name: Unit 06 - Q016
+::Unit 06 - Q016::[html]Which of the following is the lowest level of authentication used by the Apache Web server?{
+	~Digest
+	~NTLM
+	~Base19
+	=Basic
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74792  name: Unit 06 - Q020
+::Unit 06 - Q020::[html]AppArmor and SELinux are used to implement which of the following?{
+	~Lattice-based access controls
+	=Mandatory access controls
+	~Password protection
+	~File sharing
+}
+
+
+// question: 74842  name: Unit 06 - Q020
+::Unit 06 - Q020::[html]A set of services that get started is determined by which of the following?{
+	=Runlevel
+	~Init
+	~Process control
+	~Init.d
+}
+
+
+// question: 74793  name: Unit 06 - Q021
+::Unit 06 - Q021::[html]Service scripts in a system controlled by the init master process are kept in which directory?{
+	~/proc
+	~/etc/proc
+	~/init
+	=/etc/init.d
+}
+
+
+// question: 74843  name: Unit 06 - Q021
+::Unit 06 - Q021::[html]Which utility would you use to add or remove packages on a Debian or Ubuntu system?{
+	~Yum
+	~Apt-cache
+	=Apt-get
+	~Bin
+}
+
+
+// question: 74794  name: Unit 06 - Q022
+::Unit 06 - Q022::[html]What might services implement to provide better protection from remote attacks?{
+	=Access control lists
+	~Systemctl
+	~initd
+	~Firewall-lib
+}
+
+
+// question: 74844  name: Unit 06 - Q022
+::Unit 06 - Q022::[html]Additional packages that are necessary for a requested package to function are called which of the following?{
+	~Inheritance
+	~Terminal
+	=Dependencies
+	~Package management
+}
+
+
+// question: 74795  name: Unit 07 - Q023
+::Unit 07 - Q023::[html]Which of the following configuration files is considered first with respect to TCP Wrapper security?{
+	~/etc/inetd.conf
+	~/etc/xinetd.conf
+	=/etc/hosts.allow
+	~F/etc/hosts.deny
+}
+
+
+// question: 74845  name: Unit 07 - Q023
+::Unit 07 - Q023::[html]Which of the following library files is associated with TCP Wrapper?{
+	~/etc/libwrap.so.0
+	=/lib/libwrap.so.0
+	~/usr/lib/libwrap.so.0
+	~/var/lib/libwrap.so.0
+}
+
+
+// question: 74796  name: Unit 07 - Q024
+::Unit 07 - Q024::[html]Which of the following iptables command switches adds a rule to the middle of a chain?{
+	~-A
+	=-I
+	~-L
+	~-C
+}
+
+
+// question: 74846  name: Unit 07 - Q024
+::Unit 07 - Q024::[html]Which of the following actions is not used with the -j switch for the iptables command?{
+	~DROP
+	~REJECT
+	~LOG
+	=FORWARD
+}
+
+
+// question: 74797  name: Unit 07 - Q025
+::Unit 07 - Q025::[html]Which of these  files must exist for regular users to access the at daemon?{
+	~/etc/at
+	=/etc/at.deny
+	~/etc/at.conf
+	~/etc/at/at.deny
+}
+
+
+// question: 74847  name: Unit 07 - Q025
+::Unit 07 - Q025::[html]Which of the following commands lists the SELinux characteristics of a file?{
+	~ls filename
+	~ls -SE filename
+	~ls -l filename
+	=ls -Z filename
+}
+
+
+// question: 74798  name: Unit 07 - Q026
+::Unit 07 - Q026::[html]Which of the following commands can be used to customize the SELinux characteristics of a file?{
+	~fixfiles
+	=chcon
+	~restorecon
+	~secon
+}
+
+
+// question: 74848  name: Unit 07 - Q026
+::Unit 07 - Q026::[html]Which of the following directories include active AppArmor profiles?{
+	~/etc/apparmor/
+	=/etc/apparmor.d/
+	~/usr/share/doc/apparmor-profiles/extras/
+	~/usr/share/doc/apparmor-profiles/
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114726  name: Unit 08 - Q017
+::Unit 08 - Q017::[html]Which of the following bits of information  is contained in a WINS server?{
+	~Usernames
+	~Permissions
+	=NetBIOS names
+	~Hostnames
+}
+
+
+// question: 114727  name: Unit 08 - Q018
+::Unit 08 - Q018::[html]Which of the following directives specifies that SSH listens on a network card  with a network address  of 192.168.0.0?{
+	=ListenAddress 192.168.0.1
+	~ListenAddress 192.168.0.0/24
+	~ListenAddress 192.168.0.0/255.255.255.0
+	~ListenAddress 192.168.0.255
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74799  name: Unit 08 - Q027
+::Unit 08 - Q027::[html]Which of the following services are required with Kerberos?{
+	~Telnet
+	~NFS
+	=NTP
+	~Samba
+}
+
+
+// question: 74849  name: Unit 08 - Q027
+::Unit 08 - Q027::[html]Which of the following files would you expect to contain Kerberos keys?{
+	~krb5.keys
+	~users.krb
+	~michael.key
+	=user.keytab
+}
+
+
+// question: 74800  name: Unit 08 - Q028
+::Unit 08 - Q028::[html]Which of the following Samba directives sets the name for the local server?{
+	~hostname
+	=netbios name
+	~server_name
+	~domain name
+}
+
+
+// question: 74850  name: Unit 08 - Q028
+::Unit 08 - Q028::[html]If you want to set up a PDC, what should be the value of the security directive?{
+	=user
+	~domain
+	~server
+	~ads
+}
+
+
+// question: 74801  name: Unit 08 - Q029
+::Unit 08 - Q029::[html]Which of the following ports is a secure alternative for SMTP?{
+	~25
+	~110
+	~993
+	=465
+}
+
+
+// question: 74851  name: Unit 08 - Q029
+::Unit 08 - Q029::[html]Which of the following services or protocols can be used to add security to Telnet?{
+	=SSL
+	~NTP
+	~SSH
+	~PAP
+}
+
+
+// question: 74802  name: Unit 08 - Q030
+::Unit 08 - Q030::[html]In what file on a remote system would you copy an SSH public key?{
+	=.ssh/authorized_keys
+	~.ssh/id_rsa.pub
+	~.ssh/id_dsa.pub
+	~.ssh/id_authorized.pub
+}
+
+
+// question: 74852  name: Unit 08 - Q030
+::Unit 08 - Q030::[html]Which of the following authentication systems is not normally configured with RADIUS?{
+	~CHAP
+	~PAP
+	=PPP
+	~EAP
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/Dinhmh_SP2019
+$CATEGORY: $cat1$/Default for Information Assurance/Dinhmh_SP2019
+
+
+// question: 114728  name: Unit 09 - Q019
+::Unit 09 - Q019::[html]Which of the following commands sets a password for the MySQL administrative user?{
+}
+
+
+// question: 114729  name: Unit 09 - Q020
+::Unit 09 - Q020::[html]Which of the following is not a protocol closely associated with Asterisk?{
+	=IPP
+	~SIP
+	~RTP
+	~UDP
+}
+
+
+// question: 0  name: Switch category to $cat1$/Default for Information Assurance/De Final
+$CATEGORY: $cat1$/Default for Information Assurance/De Final
+
+
+// question: 74803  name: Unit 09 - Q031
+::Unit 09 - Q031::[html]Which of the following services is not part of the LAMP stack?{
+	~Linux
+	~Apache
+	~MySQL
+	=Postfix
+}
+
+
+// question: 74853  name: Unit 09 - Q031
+::Unit 09 - Q031::[html]What is the command that can create users and passwords for access to a Web directory in Apache?{
+	~htaccess
+	=htpasswd
+	~apachepass
+	~apacheaccess
+}
+
+
+// question: 74804  name: Unit 09 - Q032
+::Unit 09 - Q032::[html]Which of the following commands removes the php5 module in Apache on an Ubuntu system?{
+	~a2enmod php5
+	~a2rmmod php5
+	=a2dismod php5
+	~a2modprobe php5
+}
+
+
+// question: 74854  name: Unit 09 - Q032
+::Unit 09 - Q032::[html]Which of the following configuration files is most important for Postfix?{
+	=main.cf
+	~master.cf
+	~maps.cf
+	~submit.cf
+}
+
+
+// question: 74805  name: Unit 09 - Q033
+::Unit 09 - Q033::[html]Which of the following directives specify and can limit the information given about an Apache system?{
+	~banner
+	~System
+	=ServerTokens
+	~server string
+}
+
+
+// question: 74855  name: Unit 09 - Q033
+::Unit 09 - Q033::[html]In Dovecot, if you want to activate both regular and secure POP3 and IMAP services, what options would you add to the protocols directive?{
+	~imap/ssl pop3/ssl
+	~ssl_enable
+	=imaps pop3s
+	~tls_only
+}
+
+
+// question: 74806  name: Unit 10 - Q034
+::Unit 10 - Q034::[html]Which of the following commands can be used to unpack and uncompress a stock kernel in .xz format?{
+	~tar xzf
+	=tar xjf
+	~tar xbf
+	~tar xuf
+}
+
+
+// question: 74856  name: Unit 10 - Q034
+::Unit 10 - Q034::[html]Which of the following actions should you not take when implementing a new kernel?{
+	=Upgrade
+	~Install
+	~Patch
+	~Compile
+}
+
+
+// question: 74807  name: Unit 10 - Q035
+::Unit 10 - Q035::[html]Name the section of the kernel configuration tool related to formats such as ext2 and ext3.{
+	=Filesystems
+	~Device Drivers
+	~Networking
+	~Security Features
+}
+
+
+// question: 74857  name: Unit 10 - Q035
+::Unit 10 - Q035::[html]Which of the following kernel options is not related to mandatory access controls?{
+	~SELinux
+	~TOMOYO
+	=Cryptographic API
+	~AppArmor
+}
+
+
+// question: 74808  name: Unit 10 - Q036
+::Unit 10 - Q036::[html]Which of the following directives in /etc/sysctl.conf should be set to 0 to deactivate routing on the local system?{
+	=net.ipv4.ip_forward
+	~net.sys.ipv4.ip_route
+	~net.ipv4.ip_routing
+	~net.sys.ipv4.ip_source
+}
+
+
+// question: 74858  name: Unit 10 - Q036
+::Unit 10 - Q036::[html]In what configuration file can you customize the filename of the compiled kernel?{
+	~make
+	~config-`uname -r`
+	~.config
+	=Makefile
+}
+
+
+// question: 74809  name: Unit 11 - Q037
+::Unit 11 - Q037::[html]For at least how long does Red Hat provide security updates for its Enterprise Linux distributions?{
+	~Two years
+	~Fire years
+	~Seven years
+	=Ten years
+}
+
+
+// question: 74859  name: Unit 11 - Q037
+::Unit 11 - Q037::[html]Which command is commonly used to install and update packages from the command line on Red Hat systems?{
+	=yum
+	~apt
+	~get
+	~update
+}
+
+
+// question: 74810  name: Unit 11 - Q038
+::Unit 11 - Q038::[html]Before creating a bug report, which of the following actions should you take?{
+	=Copy all log files to the report.
+	~Research any FAQs.
+	~Reinstall the software.
+	~Reboot the system.
+}
+
+
+// question: 74860  name: Unit 11 - Q038
+::Unit 11 - Q038::[html]Which of the following includes a system for tracking bugs in software?{
+	~ZENworks
+	~Red Hat Network
+	~Landscape
+	=Launchpad
+}
+
+
+// question: 74811  name: Unit 11 - Q039
+::Unit 11 - Q039::[html]Which of the following configuration files is associated with unattended upgrades on Red Hat Enterprise Linux systems?{
+	~/etc/yum.conf
+	~/etc/yum/yum-daily.yum
+	=/etc/yum/yum-updatesd.conf
+	~/etc/yum.repos.d/yum-updatesd.conf
+}
+
+
+// question: 74861  name: Unit 11 - Q039
+::Unit 11 - Q039::[html]Which of the following files contain the addresses of remote repositories?{
+	=/etc/apt/sources.list
+	~/etc/apt/apt.conf
+	~/etc/apt.conf
+	~/etc/apt/apt.conf.d/10periodic
+}
+
+
+// question: 74812  name: Unit 12 - Q040
+::Unit 12 - Q040::[html]Which of the following options supports remote updates from a Web-based interface?{
+	~Minimal installation
+	~No automatic updates
+	~Install security updates automatically
+	=Manage system with Landscape
+}
+
+
+// question: 74862  name: Unit 12 - Q040
+::Unit 12 - Q040::[html]Which of the following directories is normally not appropriate as a read-only filesystem?{
+	~/boot/
+	=/home/
+	~/root/
+	~/sbin/
+}
+
+
+// question: 74813  name: Unit 12 - Q041
+::Unit 12 - Q041::[html]Which of the following log priorities provides the most important messages?{
+	~debug
+	=err
+	~info
+	~notice
+}
+
+
+// question: 74863  name: Unit 12 - Q041
+::Unit 12 - Q041::[html]Which of the following modules is associated with system logging in an rsyslog configuration file?{
+	=imuxsock
+	~imklog
+	~imudp
+	~imtcp
+}
+
+
+// question: 74814  name: Unit 12 - Q042
+::Unit 12 - Q042::[html]Which of the following commands can best collect information on the activity on a system?{
+	~top
+	=sar
+	~vmtat
+	~free
+}
+
+
+// question: 74864  name: Unit 12 - Q042
+::Unit 12 - Q042::[html]Which of the following con guration  les includes Tripwire configuration policies in a human-readable format?{
+	~twcfg.txt
+	~tw.cfg
+	=twpol.txt
+	~twpol.enc
+}
+
+
+// question: 74815  name: Unit 13 - Q043
+::Unit 13 - Q043::[html]Which of the following commands can help you discover the active hosts on the 192.168.0.0/24 network?{
+	=nmap -sP 192.168.0.0/24
+	~nmap -sH 192.168.0.0/24
+	~nmap -sh 192.168.0.0/24
+	~nmap -sK 192.168.0.0/24
+}
+
+
+// question: 74865  name: Unit 13 - Q043
+::Unit 13 - Q043::[html]Which of the following is not a password-cracking tool?{
+	=The nmap command
+	~John the Ripper
+	~Hydra
+	~RainbowCrack
+}
+
+
+// question: 74816  name: Unit 13 - Q044
+::Unit 13 - Q044::[html]Which of the following commands sets a last password change date of April 1, 2015, for user michael?{
+	~chage -c 2015-04-01
+	=chage -d 2015-04-01
+	~chage -E 2015-04-01
+	~chage -I 2015-04-01
+}
+
+
+// question: 74866  name: Unit 13 - Q044
+::Unit 13 - Q044::[html]What is the full path to the PAM configuration file that regulates password settings on a Linux system?{
+	~/etc/init.d/pam/conf
+	~/etc/common-auth
+	=/etc/pam.d/common-password
+	~/etc/passwd
+}
+
+
+// question: 74817  name: Unit 13 - Q045
+::Unit 13 - Q045::[html]Which of the following virtual machine options is the default open source solution for the latest Red Hat and Ubuntu distributions?{
+	=KVM
+	~Xen
+	~VirtualBox, open source edition
+	~Hyper-V
+}
+
+
+// question: 74867  name: Unit 14 - Q045
+::Unit 14 - Q045::[html]Which of the following commands is used to identify users who have since logged out?{
+	~who
+	~w
+	=last
+	~sar
+}
+
+
+// question: 74818  name: Unit 14 - Q046
+::Unit 14 - Q046::[html]Which of the following file extensions is not associated with software packages?{
+	=.odt
+	~.tar.gz
+	~.rpm
+	~.deb
+}
+
+
+// question: 74868  name: Unit 14 - Q046
+::Unit 14 - Q046::[html]Which of the following files is most likely to change when a system is powered down?{
+	=/etc/mtab
+	~/etc/fstab
+	~/boot/grub/menu.lst
+	~/etc/crontab
+}
+
+
+// question: 74819  name: Unit 14 - Q047
+::Unit 14 - Q047::[html]Which of the following commands is least useful for recovering data from a live system?{
+	~nc
+	=vi
+	~dmesg
+	~cat
+}
+
+
+// question: 74869  name: Unit 14 - Q047
+::Unit 14 - Q047::[html]What command can be used to duplicate the contents of a partition by its device file?{
+	=dd
+	~rsync
+	~Copy
+	~backup
+}
+
+
+// question: 74820  name: Unit 14 - Q048
+::Unit 14 - Q048::[html]Which of the following commands does not include free space in the duplication process?{
+	=rsync
+	~dd
+	~dd_rescue
+	~icat
+}
+
+
+// question: 74870  name: Unit 15 - Q048
+::Unit 15 - Q048::[html]Which of the following features of a virtual host supports resource sharing among virtual guests?{
+	~Multi-core CPUs
+	~Virtual machine
+	=Hypervisor
+	~Networking
+}
+
+
+// question: 74821  name: Unit 15 - Q049
+::Unit 15 - Q049::[html]Which of the following should be considered for inclusion when developing a process for updating packages on your system?{
+	~MySQL
+	~PostgreSQL
+	=AIDE
+	~LDAP
+}
+
+
+// question: 74871  name: Unit 15 - Q049
+::Unit 15 - Q049::[html]Which of the following distributions normally provides security updates for the longest period of time?{
+	=RHEL
+	~Fedora
+	~Ubuntu LTS
+	~Kubuntu
+}
+
+
+// question: 74822  name: Unit 15 - Q050
+::Unit 15 - Q050::[html]If you wanted to implement mandatory access controls on your Linux system, which of the following would you install?{
+	~nmap
+	=SELinux
+	~Coreutils
+	~firewalld
+}
+
+
+
+
+
+
+
+ Which command is used to display the operating system name
+a) os
+b) unix
+c) kernel
+--d) uname
+
+Which command is used to display the unix version
+--a) uname -r
+b) uname -n
+c) uname -t
+d) kernel
+
+Which of the following is considered as the super daemon in Unix?
+a) sysinit
+--b) init
+c) inetd
+d) proc
+
+ Unix is which kind of Operating System?
+a) Multi User
+b) Multi Processes
+c) Multi Tasking
+d) All of the mentioned
+
+Which command changes a file’s group owner
+a) cgrp
+--b) chgrp
+c) change
+d) group
+
+Which command creates an empty file if file does not exist?
+a) cat
+--b) touch
+c) ed
+d) read
+
+Which option of rm command is used to remove a directory with all its subdirectories
+a) –b
+b) –o
+c) –p
+--d) –r
+
+Command used to count number of character in a file is
+a) grep
+---b) wc
+c) count
+d) cut
+
+
+pwd command displays
+a) user password
+b) password file content
+--c) present working directory
+d) none of the mentioned
+
+Which of the following commands can be used to change default permissions for files and directories at the time of creation
+a) Chmod
+b) Chown
+--c) Umask
+d) Chgrp
+
+Which directory contain device special files?
+a) /etc
+b) /etc/dev
+c) /root/bin
+---d) /dev
+
+User’s Primary Group id is listed in which file, at the time of creation of the user (On a standard Unix system)
+a) --/etc/passwd
+b) /etc/groups
+c) /etc/login
+d) /etc/profile
+
+The encrypted password of a user is stored in
+--a) /etc/shadow
+b) /etc/enpasswwd
+c) /etc/.passwd
+d) /etc/passwd
+
+The /etc/passwd file doesn’t contain
+a) userid
+b) home directory for a user
+c) login shell name
+--d) none of the mentioned
+
+User id 0 is
+a) An innvalid user id
+--b) The id of the root user
+c) The id of a user when the user’s account is deleted
+d) None of the mentioned
+
+ Which of the following command can be used to change the user password?
+a) user can’t change the password
+--b) passwd
+c) passd
+d) pwd
+
+Using the ______ account of a UNIX system, one can carry out administrative functions.
+--a) root
+b) administrative
+c) user
+d) client
+
+ MAC is abbreviated as _______________
+a) Machine Access Control
+b) Mandatory Accounts Control
+c) Mandatory Access Controlling
+--d) Mandatory Access Control
+
+_______________ in a system is given so that users can use dedicated parts of the system for which they’ve been given access to.
+a) Machine Access Control
+b) Mandatory Accounts Control
+--c) Mandatory Access Control
+d) Mandatory Access Controlling
+
+
+Which tool is used to set up, maintain, and inspect the tables of IPv4 packet filter rules in the Linux kernel?
+
+
+----iptables
+
+tableconfig
+
+ipconfig
+
+vim
+
+
+
+What does GRUB stand for?
+A. Grand Unified Bootloader
+B. Grand Unification Bootloader
+C. Great Unique Bootloader
+D. Gum Removal Under Boot
+E. Great Ultimate Bootloader
+Ans: A
+
+Which directory contains all the files needed to boot the Linux system?
+A. /dev
+B. /boot
+C. /bin
+Ans: B
+
+‘mkfs’ is used to:
+A. create a filesystem on a device (such as a hard disk partition)
+B. format a floppy disk
+C. create a fast changing section on a hard disk
+D. create a named pipe (fifo) on a device
+Ans: A
+
+What makes up a Linux kernel?
+A. base kernel
+B. kernel modules
+C. all of these
+Ans: C
+
+Which firewall is most commonly used on Linux?
+A. ipchains
+B. ipfw
+C. pf
+D. iptables
+Ans: D
+
+
+What does “chmod 755 file” accomplish?
+A. Makes the file read/write/execute by the owner, read/execute by group and other.
+B. Makes the file execute by the owner, execute/read by group and other.
+C. Makes the file write/execute by the owner, execute by group and other.
+D. Makes the file read by the owner, execute by group and other.
+E. Makes the file write/read by the owner, execute by group and other.
+Ans: A
+
+
+The loaded modules in the kernel are listed in /proc/modules. You can get this list using the command:
+A. lsmod
+B. lsattr
+C. listmodules
+D. modules
+Ans: A
+
+How to reveal detailed information about CPU?
+A. sysinfo –cpu
+B. cpusage
+C. dmesg
+D. cat /proc/cpuinfo
+Ans: D
+
+The run level in a system can be configured in the file _____.
+A. /bin/runlev
+B. /sys/rinit
+C. /bin/rlev
+D. /etc/inittab
+E. /etc/syslev
+Ans: D
+
+The behavior of the system for each “runlevel” is available in the _____ file.
+A. /etc/mtab
+B. /etc/inittab
+C. /etc/hosts
+D. /etc/rlevel
+E. /etc/crontab
+Ans: B
+
+
+Which Run Level provides “Full multiuser mode with network and X display manager”?
+A. Run Level 4
+B. Run Level 5
+C. Run Level 1
+D. Run Level 3
+E. Run Level 2
+
+In a ps command output, the PPID displays the:
+A. Number of memory pages (swap) of the process
+B. Process’s scheduling priority
+C. Process ID
+D. Parent process ID
+Ans: D
+
+modprobe…
+A. types the header section of the specified module
+B. searches all filesystems for the specified module
+C. searches memory to see if the specified module is loaded to memory
+D. attempts to load a kernel module along with all its depended modules
+Ans: D
+
+Single User Mode equivalent to _____.
+A. run level 4
+B. run level 1
+C. run level 3
+D. run level 2
+E. run level 0
+Ans: B
+
+
+By default what file contains encrypted user passwords?
+A. /etc/password
+B. /etc/master.passwd
+C. /etc/passwd
+D. /etc/shadow
+E. /etc/passwdinfo
+Ans: D
+
+What program is launched by the kernel at system start up first?
+A. /sbin/start
+B. /boot
+C. /sbin/initial
+D. /sbin/init
+E. /etc/rc.d/rc.sysinit
+Ans: D
+
+How to display current iptables rules?
+A. ipfw
+B. iptables -L
+C. iptables -l
+D. route -n
+E. iptables –show
+Ans: B
+
+
+Executing the command “init 6” will _____.
+A. set the run level to 0
+B. kill the “init” process
+C. change the user interface to CUI
+D. reboot the system
+E. halt the system
+Ans: D
+
+
+Information about modules, like module dependency, and where certain types of modules reside in the filesystem, is found in:
+A. /etc/infomod.conf
+B. /etc/lsmod.conf
+C. /etc/modinfo.conf
+D. /etc/modules.conf
+Ans: D
+
+Which of the following commands can be used to change the run level?
+A. runlevel -c
+B. inittab
+C. rlev -l
+D. mod-runlevel
+E. init
+Ans: E
+
+
+“Run Level Zero (0)” stands for _____.
+A. Single User Mode
+B. Multi User Mode
+C. Halt
+D. Reboot
+E. Not Used/User Definable Mode
+Ans: C
+
+What does permission 641 (octal) mean?
+A. Owner can read and write; group can write; other can read
+B. Owner can read and write; group can write and execute; other can read
+C. Owner can read, write and execute; group can read and write; other can read
+D. Owner can read and write; group can read; other can execute
+E. Owner can read and execute; group can read and write; other can execute
+Ans: D
+
+How find the current system runlevel?
+A. sys level show
+B. init
+C. init -q
+D. runlevel -h
+E. runlevel
+Ans: E
+
+What file will show you how the kernel was started?
+A. /proc/bootargs
+B. /boot/grub/menu.lst
+C. /boot/grub/grub.conf
+D. /proc/cmdline
+Ans: D
+
+Which file contains a list of currently mounted file systems?
+A. /etc/proc/
+B. /mnt
+C. /etc/fstab
+--D. /etc/mtab
+
+Which tool monitors for file changes?
+A. Nessus
+B. crack
+--C. Tripwire
+D. nmap
+
+If Linux is the only operating system on your computer, where should you tell LILO to place the boot information?
+--A. MBR
+B. Partition boot block
+C. Floppy disk
+D. BIOS
+
+Answer – – A
+
+Which process always has the PID of 1?
+A. init
+B. kernel
+C. sync
+D. The first driver loaded
+
+Answer – – A
+
+What is /root?
+a) root filesystem
+--b) home directory of the root user
+c) the directory which contains all the directories of the filesystem
+d) none of the mentioned
+
+
+ The /dev directory contains the
+a) device drivers
+---b) device files
+c) kernel modules of device drivers
+d) none of the mentioned
+
+The permission -rwxr–r– represented in octal expression will be
+a) 777
+b) 666
+--c) 744
+d) 711
+
+
+What is the command to set the execute permissions to all the files and subdirectories within the directory /home/user1/direct
+a) chmod –r +x /home/user1/direct
+--b) chmod –R +x /home/user1/direct
+c) chmod –f –r +x /home/user1/direct
+d) chmod –F +x /home/user1/direct
+
+Which file contains the filesystems to be automatically mounted during boot?
+a) /etc/mount
+--b) /etc/fstab
+c) /etc/inittab
+d) /etc/boot
+
+
